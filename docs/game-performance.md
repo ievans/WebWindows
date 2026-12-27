@@ -143,7 +143,7 @@ mixer (4%) and Far Cry's own culling and rendering code
 An observed PC can be a return address inside a function. Optimized PE translation
 with flag analysis keeps these profile entries callable and can also follow them
 in one enclosing region. This avoids a register spill and tail call on the
-ordinary path. Once a body reaches 64 blocks it stops admitting profile entries.
+ordinary path, whatever the size of the body.
 An entry already included elsewhere cannot start a new chain of joined bodies.
 The existing region size limit still applies.
 
